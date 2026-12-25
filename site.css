@@ -1,0 +1,76 @@
+
+:root{--ink:#14163a;--text:#3d4163;--mute:#666b8c;--line:#dfe1f1;--bg:#f6f7fd;--card:#fff;--brand:#4a44d6;--brand2:#7038e6;--soft:#e9e9fd;--night:#15173f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--text);font:400 17px/1.65 'Be Vietnam Pro',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:var(--brand)}
+h1,h2,h3{color:var(--ink);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,60px);font-weight:700}
+h2{font-size:clamp(27px,3.2vw,38px);font-weight:700}
+h3{font-size:20px;font-weight:600;letter-spacing:-.01em}
+.w{max-width:1120px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--brand2);outline-offset:3px;border-radius:6px}
+header{position:sticky;top:0;z-index:9;background:rgba(246,247,253,.94);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:12px 28px;padding-top:13px;padding-bottom:13px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;color:var(--ink);text-decoration:none}
+.brand img{width:34px;height:34px}
+nav{display:flex;gap:4px 24px;flex-wrap:wrap}
+nav a{color:var(--text);text-decoration:none;font-size:15.5px;padding:5px 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--brand)}nav a.on{color:var(--ink);font-weight:600;border-color:var(--brand)}
+.btn{display:inline-block;padding:13px 24px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;background:var(--brand);color:#fff}
+.btn:hover{background:#3a34bd}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px #b9bce0}.btn.alt:hover{background:var(--soft)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero{padding:74px 0 84px}
+.hero .w{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center}
+.lead{font-size:19px;max-width:34em;margin-top:20px}
+.fine{font-size:14.5px;color:var(--mute);margin-top:18px;max-width:36em}
+section.b{padding:78px 0}
+.intro{max-width:640px;margin-bottom:38px}.intro p{margin-top:12px}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:300px 1fr;gap:12px 48px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row p+p{margin-top:10px}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.who div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.who p{margin-top:8px}
+.night{background:var(--night);color:#c6c9ec}.night h2,.night h3{color:#fff}.night a:not(.btn){color:#c3c1ff}
+.ctl{display:grid;grid-template-columns:1fr 1fr;gap:30px 56px}
+.ctl p{margin-top:6px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;padding:26px 0;border-bottom:1px solid var(--line)}
+.steps li:before{content:counter(s);width:34px;height:34px;border-radius:10px;background:var(--soft);color:var(--brand);font-weight:700;display:grid;place-items:center}
+.steps p{margin-top:7px}
+.end{text-align:center}.end .btns{justify-content:center}.end p{max-width:34em;margin:14px auto 0}
+.page{padding:64px 0 26px}.page .lead{max-width:40em}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:18px}
+.faq details p{margin-top:10px;max-width:44em}
+.faq h2{margin:44px 0 8px;font-size:26px}
+/* minh hoa man hinh dang */
+.app{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 60px -30px rgba(40,38,130,.38);padding:20px;font-size:14px;line-height:1.45}
+.app .top{display:flex;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--line);color:var(--ink);font-weight:600}
+.av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#ffb86b,#ff6f91)}
+.app .top small{display:block;font-weight:400;color:var(--mute);font-size:12.5px}
+.app .g{display:grid;grid-template-columns:128px 1fr;gap:18px;margin-top:16px}
+.vid{border-radius:12px;min-height:226px;background:linear-gradient(170deg,#31408c,#8653cf 55%,#f3936d);display:grid;place-items:center}
+.vid:after{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;opacity:.92}
+.f{margin-bottom:12px}.f b{display:block;color:var(--ink);font-weight:600;font-size:13px;margin-bottom:4px}
+.f span.i{display:block;border:1px solid var(--line);border-radius:9px;padding:8px 10px}
+.ck{display:flex;gap:14px;flex-wrap:wrap}.ck i{font-style:normal;display:flex;gap:6px;align-items:center}
+.ck i:before{content:"";width:14px;height:14px;border:1.5px solid #a9adcf;border-radius:4px}
+.app .go{display:flex;gap:10px;margin-top:4px;flex-wrap:wrap}.app .go span{padding:9px 15px;border-radius:10px;font-weight:600;background:var(--brand);color:#fff}.app .go span+span{background:var(--soft);color:var(--brand)}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:12px;text-align:center}
+/* phap ly */
+.legal{display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px;padding-bottom:80px}
+nav.toc{display:block}.toc{position:sticky;top:92px;align-self:start;font-size:14.5px;line-height:1.4;max-height:calc(100vh - 120px);overflow:auto}
+.toc a{display:block;padding:6px 0;color:var(--mute);text-decoration:none}.toc a:hover{color:var(--brand)}
+.doc{max-width:44em}.doc section{padding:0 0 34px}.doc h2{font-size:24px;margin-bottom:10px}.doc p{margin-bottom:12px}
+.doc ul{margin:0 0 14px 20px}.doc li{margin-bottom:8px;padding-left:4px}.doc li::marker{color:var(--brand)}
+code{font:500 14px ui-monospace,Consolas,monospace;background:var(--soft);color:#37319f;padding:2px 7px;border-radius:6px;overflow-wrap:anywhere}
+.meta{color:var(--mute);font-size:15.5px;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:36px 0;font-size:15px;color:var(--mute)}
+footer .w{display:flex;justify-content:space-between;gap:18px 40px;flex-wrap:wrap}footer nav a{font-size:15px;color:var(--mute)}
+@media(max-width:900px){.hero{padding:48px 0 56px}.hero .w,.legal{grid-template-columns:minmax(0,1fr);gap:40px}nav.toc{display:none}.row{grid-template-columns:1fr}.who,.ctl{grid-template-columns:1fr}section.b{padding:56px 0}}
+@media(max-width:520px){.w{padding:0 18px}.app .g{grid-template-columns:1fr}.vid{min-height:150px}nav{gap:2px 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

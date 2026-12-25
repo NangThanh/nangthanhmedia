@@ -3,118 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Năng Thanh Media</title>
-<meta name="description" content="Năng Thanh Media — a desktop tool to schedule and publish videos to authorized TikTok accounts.">
-<link rel="icon" type="image/png" sizes="256x256" href="/nangthanhmedia/favicon.png">
-<link rel="shortcut icon" href="/nangthanhmedia/favicon.ico">
-<link rel="apple-touch-icon" href="/nangthanhmedia/apple-touch-icon.png">
+<title>Năng Thanh Media — plan and publish short videos</title>
+<meta name="description" content="A Windows app for creators, small businesses and agencies to plan short videos and publish them to their own TikTok accounts.">
+<link rel="icon" type="image/png" sizes="256x256" href="favicon.png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#0a0e1a;color:#d8dbe4;font:400 16px/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.w{max-width:1120px;margin:0 auto;padding:0 32px}
-.gold{color:#8f8bf7}
-.serif{font-family:'Cormorant Garamond',Georgia,serif}
-.hero{position:relative;overflow:hidden;padding:110px 0 120px;background:radial-gradient(900px 500px at 85% 10%,rgba(99,91,236,.18),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(40,60,140,.28),transparent 60%),linear-gradient(135deg,#0d1326,#070a13)}
-.hero:after{content:"";position:absolute;right:-180px;top:50%;width:620px;height:620px;transform:translateY(-50%);border-radius:50%;border:1px solid rgba(143,139,247,.18);box-shadow:0 0 0 70px rgba(143,139,247,.03),0 0 0 140px rgba(143,139,247,.025)}
-.mono{display:block;width:96px;height:96px;margin-bottom:34px}
-.eyebrow{font:600 12px Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#7c74f2;margin-bottom:18px}
-h1{font:600 76px/1.02 'Cormorant Garamond',serif;color:#fff;letter-spacing:-.5px;margin-bottom:24px}
-h1 em{font-style:italic;color:#b4b9ff}
-.lead{max-width:600px;font-size:18px;color:#aab0c0;font-weight:300}
-.btns{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap}
-.btn{padding:14px 28px;border-radius:999px;font:500 14px Inter,sans-serif;letter-spacing:.04em;transition:.25s}
-.btn.p{background:linear-gradient(135deg,#b4b9ff,#7c74f2);color:#0a0e1a;box-shadow:0 10px 30px rgba(99,91,236,.25)}
-.btn.s{border:1px solid rgba(180,185,255,.45);color:#b4b9ff}
-.btn:hover{transform:translateY(-2px)}
-section{padding:96px 0}
-.sh{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:52px;flex-wrap:wrap}
-h2{font:600 46px/1.1 'Cormorant Garamond',serif;color:#fff}
-.sh p{max-width:420px;color:#8d93a5}
-.rule{width:56px;height:2px;background:#7c74f2;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{position:relative;padding:38px 32px;border-radius:18px;background:linear-gradient(180deg,#111830,#0c1222);border:1px solid rgba(255,255,255,.06);transition:.3s}
-.card:hover{border-color:rgba(143,139,247,.4);transform:translateY(-4px)}
-.ic{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgba(99,91,236,.12);border:1px solid rgba(99,91,236,.35);margin-bottom:24px}
-.ic svg{width:22px;height:22px;stroke:#b4b9ff;fill:none;stroke-width:1.6}
-.card h3{font:600 26px 'Cormorant Garamond',serif;color:#fff;margin-bottom:10px}
-.card p{color:#959bad;font-size:15px}
-.tag{display:inline-block;margin-top:18px;font:500 11px Inter;letter-spacing:.14em;text-transform:uppercase;color:#7c74f2}
-.alt{background:#0d1222;border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;counter-reset:s}
-.step{position:relative;padding-top:66px}
-.step:before{counter-increment:s;content:"0" counter(s);position:absolute;top:0;left:0;font:600 50px/1 'Cormorant Garamond',serif;color:transparent;-webkit-text-stroke:1px #7c74f2}
-.step h3{font:600 24px 'Cormorant Garamond',serif;color:#fff;margin-bottom:8px}
-.step p{color:#959bad;font-size:15px}
-.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.t{display:flex;gap:16px;padding:24px 26px;border-radius:14px;border:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.015)}
-.t b{flex:none;width:26px;height:26px;border-radius:50%;background:#7c74f2;color:#0a0e1a;display:flex;align-items:center;justify-content:center;font-size:13px}
-.t h4{color:#fff;font:600 15px Inter;margin-bottom:4px}
-.t p{color:#8d93a5;font-size:14px}
-.cta{text-align:center;padding:90px 0;background:radial-gradient(600px 300px at 50% 0,rgba(99,91,236,.14),transparent 70%)}
-.cta h2{margin-bottom:14px}
-.cta p{color:#8d93a5;margin-bottom:30px}
-.mail{display:inline-block;font:500 22px 'Cormorant Garamond',serif;color:#b4b9ff;border-bottom:1px solid rgba(180,185,255,.4);padding-bottom:4px;letter-spacing:.02em}
-footer{border-top:1px solid rgba(255,255,255,.06);padding:30px 0;font-size:13px;color:#6b7183}
-footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer a{margin-left:22px}footer a:hover{color:#b4b9ff}
-@media(max-width:820px){h1{font-size:50px}h2{font-size:36px}.grid,.steps,.trust{grid-template-columns:1fr}.hero{padding:70px 0 80px}section{padding:64px 0}.w{padding:0 22px}}
-</style>
-<style>
-.gx-nav{position:sticky;top:0;z-index:50;background:rgba(10,14,26,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(99,91,236,.18)}
-.gx-nav .in{max-width:1080px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.gx-nav .brand{display:flex;align-items:center;gap:10px;color:#ffffff;text-decoration:none;font:600 20px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.3px}
-.gx-nav .brand{border:0}.gx-nav .brand img{width:32px;height:32px}
-.gx-nav .links{display:flex;gap:22px}
-.gx-nav .links a{color:#b9bfcc;text-decoration:none;font:500 13px/1 Inter,system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;padding:6px 0;border-bottom:1px solid transparent}
-.gx-nav .links a:hover{color:#b4b9ff}
-.gx-nav .links a.on{color:#b4b9ff;border-bottom-color:#7c74f2}
-@media(max-width:560px){.gx-nav .in{padding:12px 18px}.gx-nav .links{gap:14px}.gx-nav .brand span{display:none}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<nav class="gx-nav"><div class="in"><a class="brand" href="/nangthanhmedia/"><img src="/nangthanhmedia/logo.png" alt=""><span>Năng Thanh Media</span></a><div class="links"><a href="/nangthanhmedia/" class="on">Home</a><a href="/nangthanhmedia/terms.html">Terms</a><a href="/nangthanhmedia/privacy.html">Privacy</a></div></div></nav>
-<div class="hero"><div class="w">
-<img class="mono" src="/nangthanhmedia/logo.png" alt="Năng Thanh Media app icon" width="96" height="96">
-<div class="eyebrow">Content publishing studio</div>
-<h1>Năng Thanh <em>Media</em></h1>
-<p class="lead">A private desktop workspace our team uses to plan, schedule and publish short-form videos to the TikTok accounts we own &mdash; securely, on time, and with every setting under the account owner's control.</p>
-<div class="btns"><a class="btn p" href="mailto:nangthanh02@gmail.com">Contact us</a><a class="btn s" href="/nangthanhmedia/privacy.html">Privacy Policy</a><a class="btn s" href="/nangthanhmedia/terms.html">Terms of Service</a></div>
-</div></div>
+<header><div class="w"><a class="brand" href="index.html"><img src="logo.png" alt="" width="34" height="34">Năng Thanh Media</a><nav aria-label="Main"><a href="index.html" class=on aria-current=page>Home</a><a href="features.html">Features</a><a href="guide.html">Guide</a><a href="support.html">Support</a></nav></div></header>
+<main>
 
-<section><div class="w">
-<div class="sh"><div><div class="rule"></div><h2>What the tool does</h2></div><p>Three focused capabilities, each built on TikTok's official developer platform.</p></div>
-<div class="grid">
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><h3>Secure sign-in</h3><p>Each account owner signs in on TikTok's own authorization page and explicitly approves the app. The connection never asks for a TikTok password.</p><span class="tag">Login Kit</span></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 14v3l2 1"/></svg></div><h3>Scheduled publishing</h3><p>Videos are uploaded at the scheduled time with the caption, privacy level and comment, duet and stitch settings chosen for that account.</p><span class="tag">Content Posting API</span></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Account insights</h3><p>Profile details and follower, following, like and video counts of authorized accounts appear in our dashboard.</p><span class="tag">Login Kit &middot; user.info</span></div>
+<div class="hero"><div class="w"><div>
+<h1>Plan your short videos. Publish them your way.</h1>
+<p class="lead">Năng Thanh Media is a Windows app for creators, small businesses and agencies. Keep your videos, captions and calendar in one place, then post to the TikTok accounts you connect.</p>
+<div class="btns"><a class="btn" href="mailto:nangthanh02@gmail.com?subject=Access%20request%20-%20N%C4%83ng%20Thanh%20Media">Request access</a><a class="btn alt" href="guide.html">See how it works</a></div>
+<p class="fine">For Windows 10 and 11. By using the App you agree to our <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+</div><figure><div class="app" role="img" aria-label="Illustration of the posting screen: account, video preview, caption, audience, interaction settings, content disclosure and the Post button">
+<div class="top"><div class="av"></div><div>Your creator account<small>Posting to this TikTok account</small></div></div>
+<div class="g"><div class="vid"></div><div>
+<div class="f"><b>Caption</b><span class="i">Three quick ways to style a small desk</span></div>
+<div class="f"><b>Who can view this video</b><span class="i">Choose an option</span></div>
+<div class="f"><b>Allow users to</b><div class="ck"><i>Comment</i><i>Duet</i><i>Stitch</i></div></div>
+<div class="f"><b>Disclose video content</b><div class="ck"><i>Your brand</i><i>Branded content</i></div></div>
+<div class="go"><span>Post</span><span>Send to drafts</span></div></div></div></div>
+<figcaption>Illustration of the posting screen</figcaption></figure></div></div>
+
+<section class="b" style="padding-top:20px"><div class="w"><div class="intro"><h2>From finished video to published post</h2></div>
+<div class="rows">
+<div class="row"><h3>Keep content organised</h3><p>Sort videos by topic, write captions ahead of time and see what is ready, scheduled or already posted.</p></div>
+<div class="row"><h3>Plan a calendar</h3><p>Choose the days and times that suit each channel, and move posts when plans change.</p></div>
+<div class="row"><h3>Check, then post</h3><p>Preview the video, edit the caption and choose who can see it before anything goes to TikTok.</p></div>
+<div class="row"><h3>Finish on your phone</h3><p>Prefer TikTok's own editor? Send the video to your TikTok inbox as a draft and complete it in the TikTok app.</p></div>
+</div><p style="margin-top:26px"><a href="features.html">See all features</a></p></div></section>
+
+<section class="b" style="padding-top:0"><div class="w"><div class="intro"><h2>Who it is for</h2></div><div class="who">
+<div><h3>Creators</h3><p>Prepare a week of original videos in one sitting and post them at a steady pace.</p></div>
+<div><h3>Small businesses</h3><p>Plan product videos and mark promotional posts with the right disclosure.</p></div>
+<div><h3>Agencies</h3><p>Work on client channels with each owner's permission, and keep every account separate.</p></div>
 </div></div></section>
 
-<section class="alt"><div class="w">
-<div class="sh"><div><div class="rule"></div><h2>How it works</h2></div><p>A simple, transparent flow that keeps the account owner in charge.</p></div>
-<div class="steps">
-<div class="step"><h3>Authorize</h3><p>The owner connects a TikTok account through the official TikTok authorization page and can revoke access at any time.</p></div>
-<div class="step"><h3>Prepare</h3><p>The team selects a video, writes the caption and sets who can view it and whether comments, duets and stitches are allowed.</p></div>
-<div class="step"><h3>Publish</h3><p>At the scheduled time the tool sends the video through the Content Posting API and confirms when TikTok has published it.</p></div>
+<section class="b night"><div class="w"><div class="intro"><h2>You stay in control of your account</h2></div><div class="ctl">
+<div><h3>You connect on TikTok</h3><p>Sign in on TikTok's own page and approve each permission. Connecting never requires giving us your TikTok password.</p></div>
+<div><h3>You choose every setting</h3><p>Audience, comments, duets, stitches and content disclosure are yours to set for each post.</p></div>
+<div><h3>Your data stays on your computer</h3><p>The App keeps its data on your own computer, with access tokens encrypted. We do not run a server that stores your TikTok data.</p></div>
+<div><h3>You can leave at any time</h3><p>Disconnect in the App or remove access in TikTok. <a href="privacy.html#choices">See your choices</a></p></div>
 </div></div></section>
-
-<section><div class="w">
-<div class="sh"><div><div class="rule"></div><h2>Our commitments</h2></div><p>Privacy and account safety come first.</p></div>
-<div class="trust">
-<div class="t"><b>&#10003;</b><div><h4>Authorized by the owner</h4><p>Connecting to TikTok's API works only through tokens issued by TikTok after the owner's consent.</p></div></div>
-<div class="t"><b>&#10003;</b><div><h4>Stored locally &amp; encrypted</h4><p>Access tokens stay on our own computer, encrypted, and are never shared.</p></div></div>
-<div class="t"><b>&#10003;</b><div><h4>Data is never sold</h4><p>Account data is used only to operate the tool for the accounts that authorized it.</p></div></div>
-<div class="t"><b>&#10003;</b><div><h4>Revoke anytime</h4><p>Disconnect in the tool or in TikTok settings; the access token is deleted at once, and other data on request.</p></div></div>
-</div></div></section>
-
-<div class="cta"><div class="w">
-<h2>Questions or requests?</h2>
-<p>For support, data requests or partnership enquiries, write to us.</p>
-<a class="mail" href="mailto:nangthanh02@gmail.com">nangthanh02@gmail.com</a>
-</div></div>
-
-<footer><div class="w"><span>&copy; 2026 Năng Thanh Media. All rights reserved.</span><span><a href="/nangthanhmedia/terms.html">Terms of Service</a><a href="/nangthanhmedia/privacy.html">Privacy Policy</a></span></div></footer>
+<section class="b end"><div class="w"><h2>Ask for access</h2><p>Năng Thanh Media runs on Windows. Write to us with the name of your channel or business, and we will reply with setup instructions.</p>
+<div class="btns"><a class="btn" href="mailto:nangthanh02@gmail.com?subject=Access%20request%20-%20N%C4%83ng%20Thanh%20Media">Request access</a><a class="btn alt" href="support.html">Read the FAQ</a></div></div></section>
+</main>
+<footer><div class="w"><div>&copy; 2026 Năng Thanh Media<br><a href="mailto:nangthanh02@gmail.com">nangthanh02@gmail.com</a></div><nav aria-label="Footer"><a href="features.html">Features</a><a href="guide.html">Guide</a><a href="support.html">Support</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav></div>
+<div class="w" style="margin-top:18px"><span>Năng Thanh Media is an independent app and is not owned, endorsed or sponsored by TikTok.</span></div></footer>
 </body>
 </html>
